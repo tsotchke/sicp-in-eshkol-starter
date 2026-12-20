@@ -1,0 +1,15 @@
+{
+  "name": "SICP in Eshkol Starter",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "customizations": {
+    "vscode": {
+      "extensions": ["tsotchke.vscode-eshkol"],
+      "settings": {
+        "editor.tabSize": 2,
+        "editor.insertSpaces": true,
+        "editor.bracketPairColorization.enabled": true
+      }
+    }
+  },
+  "postCreateCommand": "echo 'Welcome to SICP in Eshkol! Open https://sicp.eshkol.ai or edit exercises/ch01/ex1_3.esk'"
+}
