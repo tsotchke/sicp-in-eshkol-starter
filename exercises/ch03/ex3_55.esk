@@ -1,0 +1,13 @@
+;; SICP in Eshkol — Exercise 3.55
+;; Browser Workbench: https://sicp.eshkol.ai/run.html?3.55
+;; Static Problem Page: https://sicp.eshkol.ai/ex/3.55.html
+;;
+;; Define a procedure
+;; partial-sums that takes as argument a stream S and returns the
+;; stream whose elements are S_0, S_0 + S_1, S_0 + S_1 + S_2, ….
+;; For example, (partial-sums integers) should be the
+;; stream 1, 3, 6, 10, 15, ....
+
+(define (partial-sums s)
+  ;; TODO: write your solution here
+  0)

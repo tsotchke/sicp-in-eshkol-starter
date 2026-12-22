@@ -1,0 +1,9 @@
+;; SICP in Eshkol — Exercise E3.1
+;; Browser Workbench: https://sicp.eshkol.ai/run.html?E3.1
+;; Static Problem Page: https://sicp.eshkol.ai/ex/E3.1.html
+;;
+;; The Same-Fringe Problem Two binary trees share the same fringe if their leaves read left to right form the identical sequence regardless of shape. Write (same-fringe? t1 t2) using a lazy incremental iterator that halts at the first mismatching
+
+(define (same-fringe? t1 t2)
+  ;; TODO: write your solution here
+  0)

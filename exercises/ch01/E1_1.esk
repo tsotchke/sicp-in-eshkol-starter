@@ -1,0 +1,9 @@
+;; SICP in Eshkol — Exercise E1.1
+;; Browser Workbench: https://sicp.eshkol.ai/run.html?E1.1
+;; Static Problem Page: https://sicp.eshkol.ai/ex/E1.1.html
+;;
+;; Halley's Method via Second-Order AD Newton's method converges quadratically using f and f'. Halley's method achieves cubic convergence by incorporating the curvature f'': [ x_n+1 = x_n - 2 f(x_n) f'(x_n)2 [f'(x_n)]^2 - f(x_n) f''(x_n). ] Implement (halley-
+
+(define (halley-solve f guess tol)
+  ;; TODO: write your solution here
+  0)

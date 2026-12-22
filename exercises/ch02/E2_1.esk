@@ -1,0 +1,9 @@
+;; SICP in Eshkol — Exercise E2.1
+;; Browser Workbench: https://sicp.eshkol.ai/run.html?E2.1
+;; Static Problem Page: https://sicp.eshkol.ai/ex/E2.1.html
+;;
+;; Bottom-Up Algebraic Simplifier The unsimplified derivative of x(x+3) contains redundant zeros and ones. Write a recursive term rewriter (simplify expr) using match that simplifies subexpressions first, eliminates additive zeros and multiplicative iden
+
+(define (simplify expr)
+  ;; TODO: write your solution here
+  0)

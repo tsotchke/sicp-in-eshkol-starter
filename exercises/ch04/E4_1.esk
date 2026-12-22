@@ -1,0 +1,8 @@
+;; SICP in Eshkol — Exercise E4.1
+;; Browser Workbench: https://sicp.eshkol.ai/run.html?E4.1
+;; Static Problem Page: https://sicp.eshkol.ai/ex/E4.1.html
+;;
+;; Capture-Free Hygienic \texttt{swap! Macro. Define (swap! a b) via define-syntax and syntax-rules using an internal variable named tmp. Test it on a caller whose own bindings are named tmp and other, verifying that hygiene prevents capture and exchanges bot
+
+;; TODO: write your Eshkol expression below
+(display "Replace this with your solution") (newline)

@@ -1,0 +1,14 @@
+;; SICP in Eshkol — Exercise 2.17
+;; Browser Workbench: https://sicp.eshkol.ai/run.html?2.17
+;; Static Problem Page: https://sicp.eshkol.ai/ex/2.17.html
+;;
+;; Define a procedure
+;; last-pair that returns the list that contains only the last element of a
+;; given (nonempty) list:
+;;
+;; (last-pair (list 23 72 149 34))
+;; (34)
+
+(define (last-pair2 xs)
+  ;; TODO: write your solution here
+  0)

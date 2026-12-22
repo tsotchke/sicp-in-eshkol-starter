@@ -1,0 +1,13 @@
+;; SICP in Eshkol — Exercise 1.2
+;; Browser Workbench: https://sicp.eshkol.ai/run.html?1.2
+;; Static Problem Page: https://sicp.eshkol.ai/ex/1.2.html
+;;
+;; Translate the following expression
+;; into prefix form:
+;;
+;; 5 + 4 + (2 - (3 - (6 + 4/5)))
+;; -----------------------------
+;;        3(6 - 2)(2 - 7)
+
+;; TODO: write your Eshkol expression below
+(display "Replace this with your solution") (newline)

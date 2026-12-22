@@ -1,0 +1,23 @@
+name: Starter Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify starter exercise inventory and runner
+        run: |
+          python3 scripts/check.py --list
+          python3 - <<'PY'
+          import glob, json
+          with open(".devcontainer/devcontainer.json", "r", encoding="utf-8") as f:
+              json.load(f)
+          files = glob.glob("exercises/*/*.esk")
+          assert len(files) >= 15, f"Expected >= 15 starter exercises, found {len(files)}"
+          print(f"Verified {len(files)} starter exercises and devcontainer.json.")
+          PY

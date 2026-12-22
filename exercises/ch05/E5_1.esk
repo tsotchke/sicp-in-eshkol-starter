@@ -1,0 +1,9 @@
+;; SICP in Eshkol — Exercise E5.1
+;; Browser Workbench: https://sicp.eshkol.ai/run.html?E5.1
+;; Static Problem Page: https://sicp.eshkol.ai/ex/E5.1.html
+;;
+;; Arena-Scoped Pipeline with \texttt{with-region . Write (sum-even-squares n) to build 1 dots n, filter even numbers, square them, and sum the result inside a with-region block so all intermediate cons cells reclaim synchronously on exit. Verify that (sum-even-squares
+
+(define (sum-even-squares n)
+  ;; TODO: write your solution here
+  0)

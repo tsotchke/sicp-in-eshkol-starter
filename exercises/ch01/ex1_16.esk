@@ -1,0 +1,11 @@
+;; SICP in Eshkol — Exercise 1.16
+;; Browser Workbench: https://sicp.eshkol.ai/run.html?1.16
+;; Static Problem Page: https://sicp.eshkol.ai/ex/1.16.html
+;;
+;; Design a procedure that evolves
+;; an iterative exponentiation process that uses successive squaring and uses a
+;; logarithmic number of steps, as does fast-expt.
+
+(define (power1 base n)
+  ;; TODO: write your solution here
+  0)
